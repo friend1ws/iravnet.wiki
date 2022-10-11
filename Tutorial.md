@@ -177,7 +177,8 @@ singularity exec $PWD/image/iravnet_0.1.0b15.sif bash $PWD/run_iravnet.sh ERR188
 After successful execution, you will be able to find the result file names as `$PWD/iravnet/ERR188021/ERR188021.iravnet.filt.vcf.gz`.
 
 
-## [Appendix] Download gnomAD data files
+## Appendix
+### Download gnomAD data files
 
 You can also download the gnomAD data files to local storage and run `iravnet annotate`.
 
